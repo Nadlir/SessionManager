@@ -1,0 +1,43 @@
+/* src/components/DataViewPage.css */
+
+.data-view-container {
+  padding: 20px 0;
+}
+
+.header-controls {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  justify-content: center; 
+}
+
+/* Base style for buttons */
+.icon-button {
+  display: flex;
+  align-items: center;
+  gap: 8px; 
+  padding: 10px 20px;
+  background-color: #28a745; 
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.2s;
+  text-transform: uppercase;
+  /* --- FIX: Setting fixed height/width for the button itself if needed --- */
+  height: 40px; /* Set a fixed height for the button */
+}
+
+.icon-button:hover {
+  background-color: #1e7e34;
+}
+
+.icon-button img {
+  /* --- CRITICAL FIX FOR ICON SIZE --- */
+  width: 20px; 
+  height: 20px; 
+  object-fit: contain; /* Ensures the large image scales down correctly */
+  filter: brightness(0) invert(1); 
+}

@@ -1,0 +1,97 @@
+/* src/components/modals/ClientTableModal.css */
+
+/* Specific styles for the Client Table Modal container */
+.client-table-modal {
+    max-width: 800px; /* Make the modal wider to fit the table */
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.modal-header h2 {
+    margin: 0;
+    color: #007bff;
+}
+
+/* Style for the table inside the modal */
+.table-container-modal table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.table-container-modal th, .table-container-modal td {
+    padding: 10px 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.table-container-modal th {
+    background-color: #f8f9fa; /* Lighter header color */
+    color: #495057;
+    font-weight: 600;
+}
+
+.table-container-modal tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* --- CRITICAL FIX: Action buttons inside the Client Modal Table --- */
+.action-buttons-client {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Set dimensions for the button container */
+.action-buttons-client button {
+    padding: 5px; 
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    width: 32px; /* Fixed button size */
+    height: 32px; /* Fixed button size */
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+}
+
+/* Set dimensions for the image inside the button */
+.action-buttons-client button img {
+    width: 18px; /* Fixed icon size */
+    height: 18px; /* Fixed icon size */
+    object-fit: contain;
+}
+
+/* --- General button styles (copied from DataTable.css for consistency) --- */
+.action-buttons-client .edit-button {
+    background-color: #ffc107; 
+}
+.action-buttons-client .edit-button:hover {
+    background-color: #e0a800;
+}
+.action-buttons-client .delete-button {
+    background-color: #dc3545; 
+    color: white; 
+}
+.action-buttons-client .delete-button:hover {
+    background-color: #c82333;
+}
+
+.small-icon-button {
+    font-size: 14px;
+    padding: 8px 12px;
+}
+.small-icon-button img {
+    width: 16px;
+    height: 16px;
+    margin-right: 5px;
+}
